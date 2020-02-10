@@ -1,0 +1,1 @@
+Version number guideline: https://semver.org/
